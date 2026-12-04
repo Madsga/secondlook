@@ -51,8 +51,10 @@ export function QueuePage() {
               </>
             )}
           </Headline>
+          <p className={`${styles.heroNote} ${styles.heroNoteBelow}`}>
+            {copy.queueIntro(agentDecisionsToday(state), n)}
+          </p>
         </div>
-        <p className={styles.heroNote}>{copy.queueIntro(agentDecisionsToday(state), n)}</p>
       </div>
 
       <div className={styles.queueColumns}>
@@ -93,7 +95,10 @@ export function QueuePage() {
           ) : null}
         </div>
 
-        <aside className={styles.side} aria-label="Low risk and today’s stats">
+        <aside
+          className={n > 0 ? `${styles.side} ${styles.sideAligned}` : styles.side}
+          aria-label="Low risk and today’s stats"
+        >
           <LowRiskCard
             count={lowTotals.count}
             amount={lowTotals.amount}

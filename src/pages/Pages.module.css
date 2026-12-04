@@ -38,6 +38,13 @@
   color: var(--text-2);
 }
 
+/* Note placed under the headline instead of beside it. */
+.heroNoteBelow {
+  width: auto;
+  margin-top: var(--s2);
+  padding-bottom: 0;
+}
+
 .heroNoteSmall {
   font-size: var(--button-size);
   line-height: 22px;
@@ -113,6 +120,14 @@
   flex-direction: column;
   gap: var(--s4);
   min-width: 0;
+}
+
+/* Drop the side column by the risk-group label row (label line + gap)
+   so the low-risk card's top lines up with the first decision row. */
+@media (min-width: 1200px) {
+  .sideAligned {
+    padding-top: calc(var(--label-line) + var(--s3));
+  }
 }
 
 .tiles {
