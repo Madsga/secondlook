@@ -1,0 +1,15 @@
+.tag {
+  display: inline-block;
+  font-size: var(--tag-size);
+  line-height: var(--tag-line);
+  font-weight: 500;
+  letter-spacing: 0;
+  padding: 0 6px;
+  color: var(--tag-text);
+  background: var(--surface);
+  white-space: nowrap;
+}
+
+.outlined {
+  border: 1px solid var(--border);
+}

@@ -1,0 +1,81 @@
+.shell {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.frame {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.skip {
+  position: absolute;
+  left: var(--s4);
+  top: -100px;
+  z-index: 100;
+  background: var(--ink);
+  color: #fff;
+  padding: var(--s3) var(--s4);
+  font-weight: 600;
+}
+
+.skip:focus {
+  top: var(--s4);
+  outline: 2px solid #fff;
+  box-shadow: 0 0 0 4px var(--ink);
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: var(--s5) var(--s4) var(--s4);
+  min-width: 0;
+}
+
+.main:focus {
+  outline: none;
+}
+
+.spacious {
+  padding-top: 28px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+  padding: 0 var(--s5) var(--s4);
+  font-size: var(--caption-size);
+  line-height: var(--caption-line);
+  color: var(--muted-on-bg);
+  letter-spacing: 0;
+}
+
+.reset {
+  background: none;
+  border: 0;
+  padding: 0 var(--s2);
+  min-height: 44px;
+  color: var(--muted-on-bg);
+  font-size: var(--caption-size);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.reset:hover {
+  color: var(--ink);
+}
+
+@media (max-width: 599px) {
+  .main {
+    padding: var(--s4) var(--s2) var(--s4);
+  }
+  .footer {
+    padding: 0 var(--s3) var(--s3);
+  }
+}

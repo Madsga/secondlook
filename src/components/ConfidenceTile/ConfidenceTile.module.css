@@ -1,0 +1,22 @@
+.tile {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--button-size);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--ink);
+}
+
+.high {
+  background: var(--high);
+}
+.medium {
+  background: var(--medium);
+}
+.low {
+  background: var(--low);
+}

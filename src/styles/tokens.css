@@ -1,0 +1,124 @@
+/* Second Look design tokens. Colour is scarce and always means something. */
+:root {
+  /* Colour */
+  --bg: #e6e6e6;
+  --surface: #ffffff;
+  --surface-hover: #f5f5f5;
+  --ink: #111111;
+  --text-2: #444444;
+  --muted: #6b6b6b;
+  --muted-on-bg: #595959;
+  --divider: #cfcfcf;
+  --border: #d4d4d4;
+  --border-button: #d0d0d0;
+  --border-switch: #c8c8c8;
+  --tag-text: #333333;
+
+  --high: #ff7a00;
+  --medium: #ecff6b;
+  --low: #a6e6a0;
+  --people: #7b86ff;
+  --pink: #ffa6e6;
+  --sky: #a9c0ff;
+  --danger: #c8321a;
+  --danger-hover: #a92812;
+
+  --unclear-bg: #ffb199;
+  --unclear-fg: #5a1300;
+  --passed-bg: var(--low);
+  --passed-fg: #123a10;
+  --warning-bg: var(--medium);
+  --warning-fg: #3d4200;
+  --low-fg: #1f3a1d;
+  --people-fg: #10163f;
+  --pink-fg: #4a1d3f;
+  --tile-label: rgba(0, 0, 0, 0.7);
+
+  --backdrop: rgba(17, 17, 17, 0.38);
+  --shadow-sheet: 0 20px 60px rgba(0, 0, 0, 0.28);
+
+  /* Type */
+  --font: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --tracking: -0.3px;
+
+  --display-size: 56px;
+  --display-line: 60px;
+  --display-tracking: -2.4px;
+  --h1-lg-size: 48px;
+  --h1-lg-line: 52px;
+  --h1-lg-tracking: -2px;
+  --h1-size: 44px;
+  --h1-line: 48px;
+  --h1-tracking: -1.8px;
+  --stat-size: 36px;
+  --stat-line: 42px;
+  --stat-tracking: -1.4px;
+  --modal-size: 28px;
+  --modal-line: 34px;
+  --modal-tracking: -1.1px;
+  --body-lg-size: 18px;
+  --body-lg-line: 26px;
+  --body-size: 16px;
+  --body-line: 22px;
+  --button-size: 15px;
+  --secondary-size: 14px;
+  --secondary-line: 20px;
+  --caption-size: 13px;
+  --caption-line: 19px;
+  --label-size: 12px;
+  --label-line: 16px;
+  --label-tracking: 0.4px;
+  --tag-size: 11px;
+  --tag-line: 16px;
+
+  /* Space */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s8: 32px;
+
+  --control: 48px;
+  --chip: 36px;
+  --row-min: 64px;
+  --content-max: 1440px;
+
+  /* Motion */
+  --fade: 120ms;
+}
+
+@media (max-width: 899px) {
+  :root {
+    --display-size: 48px;
+    --display-line: 52px;
+    --display-tracking: -2px;
+    --h1-lg-size: 44px;
+    --h1-lg-line: 48px;
+    --h1-lg-tracking: -1.8px;
+    --h1-size: 36px;
+    --h1-line: 42px;
+    --h1-tracking: -1.4px;
+  }
+}
+
+@media (max-width: 599px) {
+  :root {
+    --display-size: 40px;
+    --display-line: 44px;
+    --display-tracking: -1.6px;
+    --h1-lg-size: 36px;
+    --h1-lg-line: 42px;
+    --h1-lg-tracking: -1.4px;
+    --h1-size: 30px;
+    --h1-line: 36px;
+    --h1-tracking: -1.1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --fade: 0ms;
+  }
+}

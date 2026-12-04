@@ -1,0 +1,65 @@
+.tile {
+  flex: 1;
+  min-width: 0;
+  color: var(--ink);
+}
+
+.md {
+  padding: var(--s4);
+}
+
+.lg {
+  padding: var(--s4) var(--s5);
+}
+
+.tile .label {
+  color: var(--tile-label);
+}
+
+.value {
+  font-weight: 700;
+  margin-top: var(--s1);
+}
+
+.md .value {
+  font-size: 32px;
+  line-height: 38px;
+  letter-spacing: -1.2px;
+}
+
+.lg .value {
+  font-size: var(--stat-size);
+  line-height: var(--stat-line);
+  letter-spacing: var(--stat-tracking);
+}
+
+.sub {
+  font-size: var(--secondary-size);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.sky {
+  background: var(--sky);
+}
+.orange {
+  background: var(--high);
+}
+.lime {
+  background: var(--medium);
+}
+.mint {
+  background: var(--low);
+}
+.pink {
+  background: var(--pink);
+}
+.tile.pink .label {
+  color: var(--pink-fg);
+}
+.periwinkle {
+  background: var(--people);
+}
+.tile.periwinkle .label {
+  color: var(--people-fg);
+}

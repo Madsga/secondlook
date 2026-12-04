@@ -1,0 +1,26 @@
+.headline {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.headline:focus {
+  outline: none;
+}
+
+.display {
+  font-size: var(--display-size);
+  line-height: var(--display-line);
+  letter-spacing: var(--display-tracking);
+}
+
+.xl {
+  font-size: var(--h1-lg-size);
+  line-height: var(--h1-lg-line);
+  letter-spacing: var(--h1-lg-tracking);
+}
+
+.lg {
+  font-size: var(--h1-size);
+  line-height: var(--h1-line);
+  letter-spacing: var(--h1-tracking);
+}

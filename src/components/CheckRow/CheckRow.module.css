@@ -1,0 +1,53 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 52px;
+  padding: var(--s2) var(--s5);
+  border-bottom: 1px dashed var(--divider);
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.name {
+  flex: 1;
+  min-width: 0;
+}
+
+.pill {
+  font-size: var(--caption-size);
+  font-weight: 600;
+  line-height: 22px;
+  padding: 0 var(--s2);
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.passed .icon,
+.passed .pill {
+  background: var(--passed-bg);
+  color: var(--passed-fg);
+}
+
+.warning .icon,
+.warning .pill {
+  background: var(--warning-bg);
+  color: var(--warning-fg);
+}
+
+.unclear .icon,
+.unclear .pill {
+  background: var(--unclear-bg);
+  color: var(--unclear-fg);
+}

@@ -1,0 +1,133 @@
+.bar {
+  margin: var(--s4) var(--s4) 0;
+  min-height: 56px;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  padding-left: var(--s5);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
+}
+
+.home {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  margin-right: auto;
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+  margin-right: var(--s8);
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  min-height: 44px;
+  font-size: var(--button-size);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.navText {
+  border-bottom: 2px solid transparent;
+  line-height: 20px;
+}
+
+.navLink:hover .navText {
+  color: var(--ink);
+}
+
+.active {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.active .navText {
+  border-bottom-color: var(--ink);
+}
+
+.navIcon {
+  display: none;
+}
+
+.user {
+  font-size: var(--secondary-size);
+  color: var(--muted);
+  margin-right: var(--s6);
+  white-space: nowrap;
+}
+
+.queue {
+  align-self: stretch;
+  min-height: 56px;
+  background: var(--ink);
+  color: #fff;
+  font-size: var(--button-size);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--s8);
+  gap: 10px;
+}
+
+.badge {
+  background: var(--medium);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  padding: 0 6px;
+  letter-spacing: 0;
+}
+
+@media (max-width: 1199px) {
+  .user {
+    display: none;
+  }
+}
+
+@media (max-width: 899px) {
+  .nav {
+    gap: var(--s4);
+    margin-right: var(--s4);
+  }
+  .navIcon {
+    display: flex;
+  }
+  .navText {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .navLink {
+    min-width: 44px;
+    justify-content: center;
+    border-bottom: 2px solid transparent;
+  }
+  .active {
+    border-bottom-color: var(--ink);
+  }
+  .queue {
+    padding: 0 var(--s5);
+  }
+}
+
+@media (max-width: 599px) {
+  .bar {
+    margin: var(--s2) var(--s2) 0;
+    padding-left: var(--s3);
+  }
+  .nav {
+    gap: var(--s1);
+    margin-right: var(--s2);
+  }
+  .queue {
+    padding: 0 var(--s3);
+  }
+}
